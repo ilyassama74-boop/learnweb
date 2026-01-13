@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>LearnWeb – Plateforme d’apprentissage Web</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- Bootstrap 5 -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css" rel="stylesheet">
+
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    body{
+      font-family: 'Poppins', sans-serif;
+      background:#f4f7fb;
+      color:#333;
+    }
+    /* HERO */
+    .hero{
+      background: linear-gradient(135deg, #1e3c72, #2a5298);
+      color: white;
+      padding: 120px 20px 100px;
+    }
+    .hero h1{
+      font-size: 3.2rem;
+      font-weight: 700;
+    }
+    .hero p{
+      font-size: 1.25rem;
+      opacity: .95;
+      max-width:700px;
+      margin:auto;
+    }
+
+    /* WELCOME */
+    .welcome{
+      background:white;
+      border-radius:20px;
+      padding:40px;
+      margin-top:-60px;
+      box-shadow:0 20px 40px rgba(0,0,0,.1);
+    }
+
+    .section-title{
+      color:#1e3c72;
+      font-weight:700;
+    }
+
+    /* CARDS */
+    .card{
+      border:none;
+      border-radius:18px;
+      transition: all .35s ease;
+      background:white;
+    }
+    .card:hover{
+      transform: translateY(-12px);
+      box-shadow:0 18px 35px rgba(0,0,0,.15);
+    }
+
+    /* FOOTER */
+    footer{
+      background:#0f172a;
+      color:#cbd5e1;
+    }
+    footer h5{
+      color:white;
+    }
+    footer a{
+      color:#93c5fd;
+      text-decoration:none;
+    }
+    footer a:hover{
+      text-decoration:underline;
+    }
+  </style>
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top shadow">
+  <div class="container">
+    <a class="navbar-brand fw-bold" href="#">LearnWeb</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="menu">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link active" href="home.html">Accueil</a></li>
+        <li class="nav-item"><a class="nav-link" href="html.html">HTML</a></li>
+        <li class="nav-item"><a class="nav-link" href="css.html">CSS</a></li>
+        <li class="nav-item"><a class="nav-link" href="bootstrap.html">Bootstrap</a></li>
+        <li class="nav-item"><a class="nav-link" href="projet-final.html">Projet Final</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section class="hero text-center">
+  <div class="container">
+    <h1>Bienvenue sur LearnWeb</h1>
+    <p class="mt-3">Une plateforme éducative dédiée à l’apprentissage du développement web avec HTML, CSS et Bootstrap.</p>
+    <a href="#roadmap" class="btn btn-light btn-lg mt-4 px-4">Commencer l’apprentissage</a>
+  </div>
+</section>
+
+<!-- WELCOME -->
+<section class="container">
+  <div class="welcome text-center">
+    <h2 class="section-title mb-3">Pourquoi ce site ?</h2>
+    <p>
+      LearnWeb a été créé pour aider les étudiants et les débutants à comprendre les bases du développement web.
+      Cette plateforme explique les concepts essentiels de manière simple, progressive et pratique afin de permettre
+      à chacun de créer son premier site web professionnel.
+    </p>
+  </div>
+</section>
+
+<!-- AVANTAGES -->
+<section class="container my-5">
+  <h2 class="text-center section-title mb-4">Ce que vous allez apprendre</h2>
+  <div class="row g-4">
+    <div class="col-md-4">
+      <div class="card p-4 text-center">
+        <i class="bi bi-code-slash fs-1 text-primary"></i>
+        <h5 class="mt-3">HTML</h5>
+        <p>Nous allons apprendre à créer la structure d’une page web avec les balises essentielles et organiser le contenu.</p>
+      </div>
+    </div>
+    <div class="col-md-4">
+      <div class="card p-4 text-center">
+        <i class="bi bi-palette fs-1 text-success"></i>
+        <h5 class="mt-3">CSS</h5>
+        <p>Nous allons apprendre à styliser nos pages avec couleurs, polices, marges, animations et mise en forme générale.</p>
+      </div>
+    </div>
+    <div class="col-md-4">
+      <div class="card p-4 text-center">
+        <i class="bi bi-bootstrap fs-1 text-danger"></i>
+        <h5 class="mt-3">Bootstrap</h5>
+        <p>Nous allons apprendre à créer des sites responsives et modernes en utilisant le système de grille, les composants et les utilitaires Bootstrap..</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+
+<!-- PROJET FINAL -->
+<section id="final-project" class="container my-5">
+  <h2 class="text-center section-title mb-4">objectif final DE <strong>LearnWeb</strong></h2>
+  <div class="row g-4">
+
+    <!-- Étape 1 -->
+    <div class="col-md-3">
+      <div class="card p-4 text-center">
+        <i class="bi bi-file-code fs-1 text-primary"></i>
+        <h5 class="mt-3">1️⃣ Bases HTML</h5>
+        <p>Apprendre les bases du HTML pour construire la structure d’une page web avec les balises essentielles.</p>
+      </div>
+    </div>
+
+    <!-- Étape 2 -->
+    <div class="col-md-3">
+      <div class="card p-4 text-center">
+        <i class="bi bi-brush fs-1 text-success"></i>
+        <h5 class="mt-3">2️⃣ Mise en forme CSS</h5>
+        <p>écouvrir le CSS pour mettre en forme tes pages : couleurs, polices, alignements et premières animations.</p>
+      </div>
+    </div>
+
+    <!-- Étape 3 -->
+    <div class="col-md-3">
+      <div class="card p-4 text-center">
+        <i class="bi bi-bootstrap fs-1 text-danger"></i>
+        <h5 class="mt-3">3️⃣ Bootstrap & Responsive</h5>
+        <p>Utiliser le framework Bootstrap afin de rendre ton site responsive et adapté à tous les écrans. </p>
+      </div>
+    </div>
+
+    <!-- Étape 4 -->
+    <div class="col-md-3">
+      <div class="card p-4 text-center">
+        <i class="bi bi-trophy fs-1 text-warning"></i>
+        <h5 class="mt-3">4️⃣ Projet final</h5>
+        <p>Si tu maîtrises HTML, CSS et Bootstrap, tu seras capable de créer ton premier site web complet et fonctionnel. </p>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="pt-5 pb-3">
+  <div class="container">
+    <div class="row">
+      <div class="col-md-4">
+        <h5>LearnWeb</h5>
+        <p>Plateforme éducative pour apprendre le développement web pas à pas.</p>
+      </div>
+      <div class="col-md-4">
+        <h5>Navigation</h5>
+        <ul class="list-unstyled">
+          <li><a href="home.html">Accueil</a></li>
+          <li><a href="html.html">HTML</a></li>
+          <li><a href="css.html">CSS</a></li>
+          <li><a href="bootstrap.html">Bootstrap</a></li>
+          <li><a href="projet-final.html">Projet Final</a></li>
+        </ul>
+      </div>
+      <div class="col-md-4">
+        <h5>Projet</h5>
+        <p>Projet académique réalisé avec :</p>
+        <p>HTML • CSS • Bootstrap • JavaScript</p>
+      </div>
+    </div>
+    <hr class="border-secondary">
+    <p class="text-center mb-0">© 2025 - 2026 LearnWeb – Tous droits réservés</p>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
